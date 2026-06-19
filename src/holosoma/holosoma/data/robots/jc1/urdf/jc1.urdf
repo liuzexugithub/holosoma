@@ -1,0 +1,1671 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="JC01-URDF.SLDASM">
+  <link
+    name="Robotbase">
+    <inertial>
+      <origin
+        xyz="-0.0992605931894823 -0.000332943537848693 0.0320225925131804"
+        rpy="0 0 0" />
+      <mass
+        value="7.93231651619663" />
+      <inertia
+        ixx="0.0195204163863302"
+        ixy="-4.02441242038781E-09"
+        ixz="-3.34829404136311E-06"
+        iyy="0.0116628047159273"
+        iyz="2.54673829395834E-10"
+        izz="0.0156626356339659" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/Robotbase.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.498039215686275 0.498039215686275 0.498039215686275 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/Robotbase.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="right_hip_roll">
+    <inertial>
+      <origin
+        xyz="0.0728917587004032 1.52707100117833E-07 0.0112776587731477"
+        rpy="0 0 0" />
+      <mass
+        value="1.85637910841745" />
+      <inertia
+        ixx="0.00213297796737978"
+        ixy="6.32957740547598E-09"
+        ixz="-9.78353844580387E-06"
+        iyy="0.00242261915163476"
+        iyz="-6.45331738085628E-10"
+        izz="0.00377768450832062" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_hip_roll.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 0.56078431372549 0.152941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_hip_roll.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hip_roll"
+    type="revolute">
+    <origin
+      xyz="-0.076 -0.117 0"
+      rpy="0 0 0" />
+    <parent
+      link="Robotbase" />
+    <child
+      link="right_hip_roll" />
+    <axis
+      xyz="-1 0 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_hip_yaw">
+    <inertial>
+      <origin
+        xyz="1.35629995598192E-06 -0.000977175263793983 -0.0729900090413867"
+        rpy="0 0 0" />
+      <mass
+        value="2.77658064770664" />
+      <inertia
+        ixx="0.00409215039756903"
+        ixy="5.71592542083861E-09"
+        ixz="-3.96905542342203E-08"
+        iyy="0.00536483318231"
+        iyz="-0.000177040560941861"
+        izz="0.00401184443932814" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_hip_yaw.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_hip_yaw.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hip_yaw"
+    type="revolute">
+    <origin
+      xyz="0.076 0 -0.021"
+      rpy="0 0 0" />
+    <parent
+      link="right_hip_roll" />
+    <child
+      link="right_hip_yaw" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_hip_pitch">
+    <inertial>
+      <origin
+        xyz="0.000175251641937229 0.0443601249145502 -0.205496082878105"
+        rpy="0 0 0" />
+      <mass
+        value="1.96515355762085" />
+      <inertia
+        ixx="0.0152792419103147"
+        ixy="-2.39369883742288E-06"
+        ixz="0.000408398039749911"
+        iyy="0.0157589832724171"
+        iyz="-5.06449653928272E-05"
+        izz="0.00115903570092131" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_hip_pitch.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.498039215686275 0.498039215686275 0.498039215686275 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_hip_pitch.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_hip_pitch"
+    type="revolute">
+    <origin
+      xyz="0 -0.044 -0.08"
+      rpy="0 0 0" />
+    <parent
+      link="right_hip_yaw" />
+    <child
+      link="right_hip_pitch" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_knee_pitch">
+    <inertial>
+      <origin
+        xyz="-0.00479817481804811 -0.000673119764650884 -0.163821760810086"
+        rpy="0 0 0" />
+      <mass
+        value="3.65458142135487" />
+      <inertia
+        ixx="0.0170577877061894"
+        ixy="9.70020078225586E-07"
+        ixz="0.000420907700573024"
+        iyy="0.018962583134442"
+        iyz="-8.17901642535784E-05"
+        izz="0.00351997920950259" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_knee_pitch.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.498039215686275 0.498039215686275 0.498039215686275 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_knee_pitch.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_knee_pitch"
+    type="revolute">
+    <origin
+      xyz="0 0.044 -0.36"
+      rpy="0 0 0" />
+    <parent
+      link="right_hip_pitch" />
+    <child
+      link="right_knee_pitch" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_ankle_pitch">
+    <inertial>
+      <origin
+        xyz="-2.74647759973708E-10 -2.58387598817134E-09 -4.04926905970271E-05"
+        rpy="0 0 0" />
+      <mass
+        value="0.0717591411296666" />
+      <inertia
+        ixx="7.15512759391309E-06"
+        ixy="-1.45736935830242E-12"
+        ixz="-1.16934370988795E-12"
+        iyy="5.32578503120169E-06"
+        iyz="5.1975805900582E-12"
+        izz="8.82841069067272E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_ankle_pitch.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.498039215686275 0.498039215686275 0.498039215686275 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_ankle_pitch.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_ankle_pitch"
+    type="revolute">
+    <origin
+      xyz="0 0 -0.36"
+      rpy="0 0 0" />
+    <parent
+      link="right_knee_pitch" />
+    <child
+      link="right_ankle_pitch" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_ankle_roll">
+    <inertial>
+      <origin
+        xyz="0.00889100270532974 1.84103110867362E-06 -0.0341815760660094"
+        rpy="0 0 0" />
+      <mass
+        value="0.712557285482334" />
+      <inertia
+        ixx="0.000601885641830417"
+        ixy="7.67200105364934E-08"
+        ixz="-1.46158246327725E-05"
+        iyy="0.00284899332493543"
+        iyz="-8.32625815241211E-10"
+        izz="0.00337408216162036" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_ankle_roll.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.498039215686275 0.498039215686275 0.498039215686275 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_ankle_roll.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_ankle_roll"
+    type="revolute">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="right_ankle_pitch" />
+    <child
+      link="right_ankle_roll" />
+    <axis
+      xyz="-1 0 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_hip_roll">
+    <inertial>
+      <origin
+        xyz="0.0728917587004032 1.5270710013171E-07 0.0112776587731477"
+        rpy="0 0 0" />
+      <mass
+        value="1.85637910841746" />
+      <inertia
+        ixx="0.00213297796737965"
+        ixy="6.32957740544804E-09"
+        ixz="-9.78353844575643E-06"
+        iyy="0.00242261915163436"
+        iyz="-6.45331737485441E-10"
+        izz="0.00377768450832036" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_hip_roll.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 0.56078431372549 0.152941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_hip_roll.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hip_roll"
+    type="revolute">
+    <origin
+      xyz="-0.076 0.117 0"
+      rpy="0 0 0" />
+    <parent
+      link="Robotbase" />
+    <child
+      link="left_hip_roll" />
+    <axis
+      xyz="-1 0 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_hip_yaw">
+    <inertial>
+      <origin
+        xyz="1.81807056014023E-06 0.000977175258519411 -0.0729900090413868"
+        rpy="0 0 0" />
+      <mass
+        value="2.77658064770664" />
+      <inertia
+        ixx="0.00409215039756904"
+        ixy="5.71592542019258E-09"
+        ixz="-6.65672393595137E-10"
+        iyy="0.00536483318231"
+        iyz="0.000177040561008213"
+        izz="0.00401184443932814" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_hip_yaw.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.498039215686275 0.498039215686275 0.498039215686275 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_hip_yaw.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hip_yaw"
+    type="revolute">
+    <origin
+      xyz="0.076 0 -0.021"
+      rpy="0 0 0" />
+    <parent
+      link="left_hip_roll" />
+    <child
+      link="left_hip_yaw" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_hip_pitch">
+    <inertial>
+      <origin
+        xyz="0.000459673091568354 -0.0429641643838225 -0.20684860423676"
+        rpy="0 0 0" />
+      <mass
+        value="1.90326948678104" />
+      <inertia
+        ixx="0.0152535719599736"
+        ixy="2.12369047014496E-06"
+        ixz="0.000407870767292011"
+        iyy="0.015726923413033"
+        iyz="5.05326183824921E-05"
+        izz="0.00114404097408218" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_hip_pitch.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_hip_pitch.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_hip_pitch"
+    type="revolute">
+    <origin
+      xyz="0 0.044 -0.08"
+      rpy="0 0 0" />
+    <parent
+      link="left_hip_yaw" />
+    <child
+      link="left_hip_pitch" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_knee_pitch">
+    <inertial>
+      <origin
+        xyz="-0.00477167191291515 0.000358607009014286 -0.163316437548543"
+        rpy="0 0 0" />
+      <mass
+        value="3.69065716015496" />
+      <inertia
+        ixx="0.0171049445989533"
+        ixy="-9.700362952678E-07"
+        ixz="0.000417424102306378"
+        iyy="0.0190318492763493"
+        iyz="8.17896894635287E-05"
+        izz="0.00354231197148738" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_knee_pitch.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.298039215686275 0.298039215686275 0.298039215686275 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_knee_pitch.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_knee_pitch"
+    type="revolute">
+    <origin
+      xyz="0 -0.044 -0.36"
+      rpy="0 0 0" />
+    <parent
+      link="left_hip_pitch" />
+    <child
+      link="left_knee_pitch" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_ankle_pitch">
+    <inertial>
+      <origin
+        xyz="-2.74602711045564E-10 -2.58366600336402E-09 -4.04926905851477E-05"
+        rpy="0 0 0" />
+      <mass
+        value="0.0717591411296666" />
+      <inertia
+        ixx="7.1551275939131E-06"
+        ixy="-1.45736930011329E-12"
+        ixz="-1.16934371543481E-12"
+        iyy="5.32578503120169E-06"
+        iyz="5.19758059496259E-12"
+        izz="8.82841069067272E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_ankle_pitch.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.498039215686275 0.498039215686275 0.498039215686275 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_ankle_pitch.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_ankle_pitch"
+    type="revolute">
+    <origin
+      xyz="0 0 -0.36"
+      rpy="0 0 0" />
+    <parent
+      link="left_knee_pitch" />
+    <child
+      link="left_ankle_pitch" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_ankle_roll">
+    <inertial>
+      <origin
+        xyz="0.00889100270537518 1.84103132308544E-06 -0.0341815760659957"
+        rpy="0 0 0" />
+      <mass
+        value="0.712557285482333" />
+      <inertia
+        ixx="0.000601885641830417"
+        ixy="7.67200105289801E-08"
+        ixz="-1.46158246327701E-05"
+        iyy="0.00284899332493543"
+        iyz="-8.32625816072631E-10"
+        izz="0.00337408216162036" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_ankle_roll.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.498039215686275 0.498039215686275 0.498039215686275 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_ankle_roll.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_ankle_roll"
+    type="revolute">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="left_ankle_pitch" />
+    <child
+      link="left_ankle_roll" />
+    <axis
+      xyz="-1 0 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="waist_roll">
+    <inertial>
+      <origin
+        xyz="0.0728917586983935 -1.52705281468545E-07 -0.0112776587728231"
+        rpy="0 0 0" />
+      <mass
+        value="1.85637910852407" />
+      <inertia
+        ixx="0.00213297796749976"
+        ixy="-6.32965635859733E-09"
+        ixz="9.78353846375035E-06"
+        iyy="0.00242261915169852"
+        iyz="-6.45357377663295E-10"
+        izz="0.00377768450849381" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/waist_roll.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 0.56078431372549 0.152941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/waist_roll.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="waist_roll"
+    type="revolute">
+    <origin
+      xyz="-0.076 0 0.096"
+      rpy="0 0 0" />
+    <parent
+      link="Robotbase" />
+    <child
+      link="waist_roll" />
+    <axis
+      xyz="-1 0 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="waist_yaw">
+    <inertial>
+      <origin
+        xyz="-0.000736778697165347 -0.00425736569480368 0.319277474297375"
+        rpy="0 0 0" />
+      <mass
+        value="8.42188571996282" />
+      <inertia
+        ixx="0.0528257777482617"
+        ixy="-1.37161841792013E-05"
+        ixz="-3.83398201727321E-05"
+        iyy="0.035304414904194"
+        iyz="-1.72882715401349E-05"
+        izz="0.0352597527390367" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/waist_yaw.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/waist_yaw.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="waist_yaw"
+    type="revolute">
+    <origin
+      xyz="0.076 0 0.021"
+      rpy="0 0 0" />
+    <parent
+      link="waist_roll" />
+    <child
+      link="waist_yaw" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_shoulder_pitch">
+    <inertial>
+      <origin
+        xyz="-0.00360370486127639 -0.0709224800730929 4.59464866628401E-05"
+        rpy="0 0 0" />
+      <mass
+        value="1.06134972973413" />
+      <inertia
+        ixx="0.00154039772978371"
+        ixy="6.90542363019243E-05"
+        ixz="1.71808717409142E-10"
+        iyy="0.000983779748508343"
+        iyz="-8.93765268167817E-07"
+        izz="0.00105951503610835" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_shoulder_pitch.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_shoulder_pitch.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_shoulder_pitch"
+    type="revolute">
+    <origin
+      xyz="0 -0.1675 0.359"
+      rpy="0 0 0" />
+    <parent
+      link="waist_yaw" />
+    <child
+      link="right_shoulder_pitch" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_shoulder_roll">
+    <inertial>
+      <origin
+        xyz="-0.0157386523681251 -0.00020156421607545 -0.0796789569144499"
+        rpy="0 0 0" />
+      <mass
+        value="0.798612184874038" />
+      <inertia
+        ixx="0.000664320053974032"
+        ixy="1.77141673497438E-09"
+        ixz="1.45279187267828E-05"
+        iyy="0.000598535322055245"
+        iyz="-9.2731401983043E-09"
+        izz="0.000644731362380105" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_shoulder_roll.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_shoulder_roll.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_shoulder_roll"
+    type="revolute">
+    <origin
+      xyz="0.0215 -0.0785 0"
+      rpy="0 0 0" />
+    <parent
+      link="right_shoulder_pitch" />
+    <child
+      link="right_shoulder_roll" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_shoulder_yaw">
+    <inertial>
+      <origin
+        xyz="-0.000147835279251808 0.00379524471241244 -0.115192059239669"
+        rpy="0 0 0" />
+      <mass
+        value="0.844316563543815" />
+      <inertia
+        ixx="0.000980317884204903"
+        ixy="-7.76275772228421E-09"
+        ixz="1.91318600321384E-07"
+        iyy="0.00116782601750663"
+        iyz="-3.84774586276374E-05"
+        izz="0.000552512327814743" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_shoulder_yaw.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_shoulder_yaw.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_shoulder_yaw"
+    type="revolute">
+    <origin
+      xyz="-0.0215 0 -0.119"
+      rpy="0 0 0" />
+    <parent
+      link="right_shoulder_roll" />
+    <child
+      link="right_shoulder_yaw" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_elbow_pitch">
+    <inertial>
+      <origin
+        xyz="4.54792283812227E-09 0.0165266344221309 -0.0809517805385088"
+        rpy="0 0 0" />
+      <mass
+        value="0.61957193154283" />
+      <inertia
+        ixx="0.000431345648627679"
+        ixy="1.00254629930979E-10"
+        ixz="1.77022668536245E-11"
+        iyy="0.000470769799785905"
+        iyz="1.81890023613311E-06"
+        izz="0.000264889530968651" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_elbow_pitch.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_elbow_pitch.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_elbow_pitch"
+    type="revolute">
+    <origin
+      xyz="0 -0.024 -0.131"
+      rpy="0 0 0" />
+    <parent
+      link="right_shoulder_yaw" />
+    <child
+      link="right_elbow_pitch" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_elbow_yaw">
+    <inertial>
+      <origin
+        xyz="-1.08260389658786E-07 0.00104586117488548 -0.0170462667994119"
+        rpy="0 0 0" />
+      <mass
+        value="0.154865879091491" />
+      <inertia
+        ixx="7.80969357261649E-05"
+        ixy="1.21445427448482E-10"
+        ixz="-1.36809699550493E-10"
+        iyy="7.73096090562419E-05"
+        iyz="1.61506423716933E-05"
+        izz="8.60525261130779E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_elbow_yaw.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.866666666666667 0.866666666666667 0.890196078431372 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_elbow_yaw.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_elbow_yaw"
+    type="revolute">
+    <origin
+      xyz="0 0.024 -0.12"
+      rpy="0 0 0" />
+    <parent
+      link="right_elbow_pitch" />
+    <child
+      link="right_elbow_yaw" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_wrist_pitch">
+    <inertial>
+      <origin
+        xyz="0.000250014542683762 0.0371236691660509 -0.0350700505729328"
+        rpy="0 0 0" />
+      <mass
+        value="0.575813021788878" />
+      <inertia
+        ixx="0.000521014309183442"
+        ixy="-1.15897285565289E-09"
+        ixz="-4.96934416884851E-06"
+        iyy="0.000520463716488879"
+        iyz="5.4300574401248E-06"
+        izz="0.000501652076648459" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_wrist_pitch.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.866666666666667 0.866666666666667 0.890196078431372 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_wrist_pitch.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_wrist_pitch"
+    type="revolute">
+    <origin
+      xyz="0 -0.0375 -0.046"
+      rpy="0 0 0" />
+    <parent
+      link="right_elbow_yaw" />
+    <child
+      link="right_wrist_pitch" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="right_wrist_roll">
+    <inertial>
+      <origin
+        xyz="0.0389201291861367 8.81472054637955E-05 -0.0458459721649076"
+        rpy="0 0 0" />
+      <mass
+        value="0.237244896314827" />
+      <inertia
+        ixx="0.000110259905349662"
+        ixy="-2.5446052684073E-08"
+        ixz="-1.93010883547944E-05"
+        iyy="0.000128317393974446"
+        iyz="1.59464832255527E-07"
+        izz="0.000167972473752697" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_wrist_roll.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.866666666666667 0.866666666666667 0.890196078431372 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/right_wrist_roll.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="right_wrist_roll"
+    type="revolute">
+    <origin
+      xyz="-0.0375 0.0375 -0.068"
+      rpy="0 0 0" />
+    <parent
+      link="right_wrist_pitch" />
+    <child
+      link="right_wrist_roll" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_shoulder_pitch">
+    <inertial>
+      <origin
+        xyz="-0.00361279201899801 0.070920947674988 4.5845600478045E-05"
+        rpy="0 0 0" />
+      <mass
+        value="1.06138415019045" />
+      <inertia
+        ixx="0.00154052910967147"
+        ixy="-6.87910580525122E-05"
+        ixz="-1.67793927984701E-10"
+        iyy="0.000983468140224264"
+        iyz="9.04784424993974E-07"
+        izz="0.00105916207384951" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_shoulder_pitch.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_shoulder_pitch.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_shoulder_pitch"
+    type="revolute">
+    <origin
+      xyz="0 0.1675 0.359"
+      rpy="0 0 0" />
+    <parent
+      link="waist_yaw" />
+    <child
+      link="left_shoulder_pitch" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_shoulder_roll">
+    <inertial>
+      <origin
+        xyz="-0.0157338054870693 0.000201524184031937 -0.0796720549685824"
+        rpy="0 0 0" />
+      <mass
+        value="0.798716690054934" />
+      <inertia
+        ixx="0.000664296138460697"
+        ixy="1.77146883327954E-09"
+        ixz="1.44994101097153E-05"
+        iyy="0.000598488631333569"
+        iyz="1.054970021286E-08"
+        izz="0.000644747337267459" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_shoulder_roll.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_shoulder_roll.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_shoulder_roll"
+    type="revolute">
+    <origin
+      xyz="0.0215 0.0785 0"
+      rpy="0 0 0" />
+    <parent
+      link="left_shoulder_pitch" />
+    <child
+      link="left_shoulder_roll" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_shoulder_yaw">
+    <inertial>
+      <origin
+        xyz="-0.000147497741324188 -0.00379524471241247 -0.115192059239671"
+        rpy="0 0 0" />
+      <mass
+        value="0.844316563543814" />
+      <inertia
+        ixx="0.000980317884204911"
+        ixy="1.08468350190142E-08"
+        ixz="1.98140879433151E-07"
+        iyy="0.00116782601750664"
+        iyz="3.84774586276391E-05"
+        izz="0.000552512327814737" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_shoulder_yaw.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_shoulder_yaw.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_shoulder_yaw"
+    type="revolute">
+    <origin
+      xyz="-0.0215 0 -0.119"
+      rpy="0 0 0" />
+    <parent
+      link="left_shoulder_roll" />
+    <child
+      link="left_shoulder_yaw" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_elbow_pitch">
+    <inertial>
+      <origin
+        xyz="-4.54792203730024E-09 -0.0165266344221305 -0.0809517805385085"
+        rpy="0 0 0" />
+      <mass
+        value="0.61957193154283" />
+      <inertia
+        ixx="0.000431345648627679"
+        ixy="1.00254630055198E-10"
+        ixz="-1.77022677982601E-11"
+        iyy="0.000470769799785904"
+        iyz="-1.81890023613272E-06"
+        izz="0.000264889530968652" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_elbow_pitch.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_elbow_pitch.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_elbow_pitch"
+    type="revolute">
+    <origin
+      xyz="0 0.024 -0.131"
+      rpy="0 0 0" />
+    <parent
+      link="left_shoulder_yaw" />
+    <child
+      link="left_elbow_pitch" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_elbow_yaw">
+    <inertial>
+      <origin
+        xyz="1.08260389240278E-07 -0.0010458611748837 -0.017046266799412"
+        rpy="0 0 0" />
+      <mass
+        value="0.154865879091491" />
+      <inertia
+        ixx="7.80969357261658E-05"
+        ixy="1.21445427481582E-10"
+        ixz="1.36809699554235E-10"
+        iyy="7.73096090562426E-05"
+        iyz="-1.61506423716937E-05"
+        izz="8.60525261130782E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_elbow_yaw.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.866666666666667 0.866666666666667 0.890196078431372 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_elbow_yaw.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_elbow_yaw"
+    type="revolute">
+    <origin
+      xyz="0 -0.024 -0.12"
+      rpy="0 0 0" />
+    <parent
+      link="left_elbow_pitch" />
+    <child
+      link="left_elbow_yaw" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_wrist_pitch">
+    <inertial>
+      <origin
+        xyz="0.000249144992682123 -0.0371236659045477 -0.0350698815274987"
+        rpy="0 0 0" />
+      <mass
+        value="0.575813021788869" />
+      <inertia
+        ixx="0.000521014309183442"
+        ixy="-1.160440004589E-09"
+        ixz="-4.97921963018922E-06"
+        iyy="0.00052046371648888"
+        iyz="-5.4320690654215E-06"
+        izz="0.00050165207664846" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_wrist_pitch.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.866666666666667 0.866666666666667 0.890196078431372 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_wrist_pitch.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_wrist_pitch"
+    type="revolute">
+    <origin
+      xyz="0 0.0375 -0.046"
+      rpy="0 0 0" />
+    <parent
+      link="left_elbow_yaw" />
+    <child
+      link="left_wrist_pitch" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="left_wrist_roll">
+    <inertial>
+      <origin
+        xyz="0.0389527517945731 0.000120779283047961 -0.0458459762711948"
+        rpy="0 0 0" />
+      <mass
+        value="0.2372449238631" />
+      <inertia
+        ixx="0.000110060238963271"
+        ixy="-2.54523591384355E-08"
+        ixz="-1.91956624338934E-05"
+        iyy="0.000128517073884267"
+        iyz="2.64890192435512E-07"
+        izz="0.000167972486793233" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_wrist_roll.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.866666666666667 0.866666666666667 0.890196078431372 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://JC01-URDF.SLDASM/meshes/left_wrist_roll.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="left_wrist_roll"
+    type="revolute">
+    <origin
+      xyz="-0.0375 -0.0375 -0.068"
+      rpy="0 0 0" />
+    <parent
+      link="left_wrist_pitch" />
+    <child
+      link="left_wrist_roll" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="0"
+      upper="0"
+      effort="0"
+      velocity="0" />
+  </joint>
+</robot>
